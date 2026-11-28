@@ -1,0 +1,14 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "name": "tic-tac-toe",
+      "difficulty": 1,
+      "category": "logic",
+      "technologies": ["HTML", "SCSS", "Typescript"],
+      "repository": null,
+      "demo": null,
+      "status": "ongoing"
+    }
+  ]
+}

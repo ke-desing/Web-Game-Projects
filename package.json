@@ -1,0 +1,22 @@
+{
+  "name": "web-game-projects",
+  "version": "1.0.0",
+  "description": "100 Game Projects on Web",
+  "keywords": [
+    "games"
+  ],
+  "homepage": "https://github.com/ke-desing/Web-Game-Projects#readme",
+  "bugs": {
+    "url": "https://github.com/ke-desing/Web-Game-Projects/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ke-desing/Web-Game-Projects.git"
+  },
+  "author": "ke-design",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
