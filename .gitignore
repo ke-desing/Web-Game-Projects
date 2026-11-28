@@ -44,9 +44,22 @@ jspm_packages/
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
-#other directories
+# Independent projects
 /projects/*
-!/projects/.gitkeep
+!/projects/README.md
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
 
 # TypeScript cache
 *.tsbuildinfo
